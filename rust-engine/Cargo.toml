@@ -1,0 +1,8 @@
+[package]
+name = "hft-twin-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic synthetic market-depth replay engine"
+
+[profile.release]
+opt-level = 3

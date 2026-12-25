@@ -1,0 +1,19 @@
+name: Validate digital twin
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Rust unit tests
+        run: cargo test --manifest-path rust-engine/Cargo.toml
+      - name: Python and cross-engine tests
+        run: python -m unittest discover -s tests -v
+      - name: Benchmark smoke test
+        run: python tools/benchmark.py --events 10000 --runs 2

@@ -1,0 +1,9 @@
+/build/
+/benchmarks/*.json
+/data/*.csv
+/models/*.json
+/rust-engine/target/
+__pycache__/
+*.py[cod]
+.venv/
+*.exe

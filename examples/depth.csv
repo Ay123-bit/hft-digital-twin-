@@ -1,0 +1,7 @@
+timestamp_ns,side,price_ticks,quantity,action
+1000,bid,10000,100,add
+1100,ask,10002,80,add
+1200,bid,9999,50,add
+1300,ask,10001,40,add
+1400,bid,10000,25,remove
+1500,ask,10001,40,remove
