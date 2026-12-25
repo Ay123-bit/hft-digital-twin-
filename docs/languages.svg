@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="68" viewBox="0 0 600 68" role="img" aria-labelledby="title desc">
+  <title id="title">Programming languages</title>
+  <desc id="desc">Python 76.7 percent, C++ 11.6 percent, Rust 11.6 percent</desc>
+  <defs><clipPath id="bar"><rect x="0" y="4" width="600" height="16" rx="8"/></clipPath></defs>
+  <g clip-path="url(#bar)">
+    <rect x="0" y="4" width="460.45" height="16" fill="#3572A5"/>
+    <rect x="460.45" y="4" width="69.87" height="16" fill="#f34b7d"/>
+    <rect x="530.32" y="4" width="69.68" height="16" fill="#dea584"/>
+  </g>
+  <g font-family="Verdana, DejaVu Sans, sans-serif" font-size="15" fill="#737b85">
+    <circle cx="8" cy="43" r="6" fill="#3572A5"/><text x="20" y="48">Python 76.7%</text>
+    <circle cx="213" cy="43" r="6" fill="#f34b7d"/><text x="225" y="48">C++ 11.6%</text>
+    <circle cx="400" cy="43" r="6" fill="#dea584"/><text x="412" y="48">Rust 11.6%</text>
+  </g>
+</svg>

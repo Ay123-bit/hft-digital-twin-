@@ -1,5 +1,9 @@
 # HFT Digital Twin
 
+![Language distribution: Python 76.7%, C++ 11.6%, Rust 11.6%](docs/languages.svg)
+
+Language distribution is a snapshot of the [GitHub language statistics](https://api.github.com/repos/Ay123-bit/hft-digital-twin-/languages), measured by code bytes.
+
 A reproducible, offline market-depth simulation and performance comparison for engineering teams. The twin replays synthetic price-level updates through equivalent Rust and C++ books. Python orchestrates benchmarks and trains a small latency regression model on synthetic telemetry.
 
 **Scope** — This is an engineering prototype. It has no exchange connectivity, order routing, execution, risk controls or production guarantees. The latency model is trained on generated data and has no demonstrated predictive validity for a real trading system.
